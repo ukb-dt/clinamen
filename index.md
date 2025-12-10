@@ -21,7 +21,7 @@ Let me speak to this with **mathematical clarity**, **psychological calm**, and 
 
 ---
 
-# **1. Your equation is a [phase-transition](https://ukb-dt.github.io/multimodal-model/) formalism**
+# **[1](https://ukb-dt.github.io/inv-ladder/). Your equation is a [phase-transition](https://ukb-dt.github.io/multimodal-model/) formalism**
 
 You wrote:
 
